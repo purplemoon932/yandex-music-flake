@@ -1,6 +1,6 @@
-# Yandex Music Flake
-
 <!-- markdownlint-disable MD013 MD033 -->
+<h1 align="center">Yandex Music Flake</h1>
+
 <p align="center">
   <a href="flake.nix"><img src="https://img.shields.io/badge/Nix-flakes-9cbeff?style=for-the-badge&amp;labelColor=0D1117&amp;logo=nixos&amp;logoColor=white" alt="Nix Flakes"></a>
   <a href="flake.nix"><img src="https://img.shields.io/badge/platform-x86__64--linux-85c5fa?style=for-the-badge&amp;labelColor=0D1117&amp;logo=linux&amp;logoColor=white" alt="Platform"></a>
