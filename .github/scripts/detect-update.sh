@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-root=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
+root=$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)
 tmp=${RUNNER_TEMP:-$(mktemp -d)}
 yml=${LATEST_YML:-"$tmp/latest-linux.yml"}
 

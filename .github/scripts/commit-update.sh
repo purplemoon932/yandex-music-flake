@@ -5,7 +5,7 @@ set -euo pipefail
 : "${CURRENT:?CURRENT is required}"
 : "${LATEST:?LATEST is required}"
 
-root=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
+root=$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)
 cd "$root"
 
 git config user.name "github-actions[bot]"
