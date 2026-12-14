@@ -91,7 +91,7 @@
           # Null out the bundled auto-updater: extract -> patch -> repack.
           asar extract "$app/resources/app.asar" app-unpacked
           rm "$app/resources/app.asar"
-          node ${./scripts/disable-updates.mjs} app-unpacked/index.js
+          node ${./.github/scripts/disable-updates.mjs} app-unpacked/index.js
           asar pack app-unpacked "$app/resources/app.asar"
           rm -rf app-unpacked
 
@@ -165,7 +165,7 @@
             pkgs.glibc.bin
           ];
         } ''
-          bash ${./scripts/check-ldd.sh} ${yandex-music}
+          bash ${./.github/scripts/check-ldd.sh} ${yandex-music}
           touch $out
         '';
       };
